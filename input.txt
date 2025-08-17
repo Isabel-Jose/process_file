@@ -1,0 +1,5 @@
+Hoje estou a aprender Python.
+Está muito interessante.
+Gosto de trabalhar com arquivos.
+Exercícios práticos ajudam muito.
+Em breve quero fazer mais desafios.
